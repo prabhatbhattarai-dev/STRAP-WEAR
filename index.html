@@ -21,11 +21,11 @@
             theme: {
                 extend: {
                     colors: {
-                        burgundy: '#702B3A',
-                        champagne: '#C6A56B',
-                        ivory: '#F6F0E6',
-                        rose: '#D9B8B5',
-                        charcoal: '#292626',
+                        burgundy: '#252622',
+                        champagne: '#A58B63',
+                        ivory: '#F7F6F2',
+                        rose: '#E5E1D8',
+                        charcoal: '#292A26',
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
@@ -36,7 +36,7 @@
         }
     </script>
     <style>
-        body { font-family: 'Inter', sans-serif; background-color: #F6F0E6; -webkit-tap-highlight-color: transparent; overflow-x: hidden; }
+        body { font-family: 'Inter', sans-serif; background-color: #F7F6F2; -webkit-tap-highlight-color: transparent; overflow-x: hidden; }
         .hide-scrollbar::-webkit-scrollbar { display: none; }
         .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
@@ -60,7 +60,7 @@
            shimmer sweeps, line draws, tagline fades.
            ========================================= */
         #preloader {
-            background: radial-gradient(ellipse at center, #F6F0E6 0%, #efe6d8 100%);
+            background: radial-gradient(ellipse at center, #F7F6F2 0%, #efe6d8 100%);
             transition: opacity 0.7s ease, visibility 0.7s ease;
             overflow: hidden;
         }
@@ -104,7 +104,7 @@
             font-size: clamp(2rem, 6vw, 3.5rem);
             font-weight: 700;
             letter-spacing: 0.02em;
-            color: #702B3A;
+            color: #252622;
             line-height: 1;
             perspective: 800px;
             perspective-origin: center 70%;
@@ -128,7 +128,7 @@
         }
 
         .pre-letter.amp {
-            color: #C6A56B;
+            color: #A58B63;
             font-style: italic;
             font-weight: 400;
             font-size: 0.9em;
@@ -171,8 +171,8 @@
             width: 0;
             background: linear-gradient(90deg,
                 transparent,
-                #C6A56B 30%,
-                #C6A56B 70%,
+                #A58B63 30%,
+                #A58B63 70%,
                 transparent);
             margin: 26px 0 20px;
             animation: preLineDraw 1s cubic-bezier(0.16, 1, 0.3, 1) 1.4s forwards;
@@ -188,7 +188,7 @@
             font-weight: 400;
             letter-spacing: 0.5em;
             text-transform: uppercase;
-            color: #292626;
+            color: #292A26;
             opacity: 0;
             padding-left: 0.5em;
             animation: preTaglineIn 0.7s ease 1.7s forwards;
@@ -209,7 +209,7 @@
         .pre-progress-fill {
             height: 100%;
             width: 0;
-            background: linear-gradient(90deg, #702B3A, #C6A56B);
+            background: linear-gradient(90deg, #252622, #A58B63);
             animation: preProgressFill 2.2s cubic-bezier(0.4, 0, 0.2, 1) 0.2s forwards;
         }
         @keyframes preProgressFill {
@@ -223,6 +223,22 @@
             .pre-line { margin: 20px 0 16px; }
             @keyframes preLineDraw { to { width: 140px; } }
         }
+    
+        /* STRAP & WEAR — refined editorial storefront */
+        html { scroll-behavior: smooth; }
+        body { background: #F7F6F2; color: #292A26; }
+        ::selection { background: #A58B63; color: #fff; }
+        a, button, select { -webkit-tap-highlight-color: transparent; }
+        button, a { transition: color .2s ease, background-color .2s ease, border-color .2s ease, transform .2s ease; }
+        img { display: block; }
+        #shop, #categories, #about { scroll-margin-top: 6rem; }
+        .pre-stage { animation: none; }
+        .pre-glow { opacity: .55; }
+        .pre-wordmark { letter-spacing: .045em; }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+        }
+
     </style>
 </head>
 <body class="text-charcoal antialiased flex flex-col min-h-screen relative">
@@ -640,9 +656,9 @@
                 <button onclick="closeBillModal()" class="p-2 hover:bg-rose/20 rounded-full transition text-charcoal"><i data-lucide="x" class="w-5 h-5"></i></button>
             </div>
             <div class="flex-1 overflow-y-auto p-4 bg-white">
-                <div id="bill-capture-area" style="background: #ffffff; padding: 30px; max-width: 400px; margin: 0 auto; font-family: 'Inter', sans-serif; color: #292626;">
-                    <div style="text-align: center; border-bottom: 1px solid #D9B8B5; padding-bottom: 20px; margin-bottom: 20px;">
-                        <div style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: bold; color: #702B3A; margin-bottom: 4px;">STRAP &amp; WEAR</div>
+                <div id="bill-capture-area" style="background: #ffffff; padding: 30px; max-width: 400px; margin: 0 auto; font-family: 'Inter', sans-serif; color: #292A26;">
+                    <div style="text-align: center; border-bottom: 1px solid #E5E1D8; padding-bottom: 20px; margin-bottom: 20px;">
+                        <div style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: bold; color: #252622; margin-bottom: 4px;">STRAP &amp; WEAR</div>
                         <div style="font-size: 11px; color: #666; text-transform: uppercase; letter-spacing: 2px;">Discover Style. Experience Elegance.</div>
                     </div>
                     <div style="font-size: 12px; margin-bottom: 20px; line-height: 1.8;">
@@ -651,11 +667,11 @@
                         <div style="display: flex; justify-content: space-between;"><span style="color: #666;">Phone:</span><span id="bill-phone">-</span></div>
                         <div style="display: flex; justify-content: space-between;"><span style="color: #666;">Address:</span><span id="bill-address" style="text-align: right; max-width: 60%;">-</span></div>
                     </div>
-                    <div style="border-top: 1px solid #D9B8B5; border-bottom: 1px solid #D9B8B5; padding: 15px 0; margin-bottom: 20px;">
-                        <div style="font-size: 11px; font-weight: bold; margin-bottom: 12px; color: #702B3A; text-transform: uppercase; letter-spacing: 1px;">Items Ordered</div>
+                    <div style="border-top: 1px solid #E5E1D8; border-bottom: 1px solid #E5E1D8; padding: 15px 0; margin-bottom: 20px;">
+                        <div style="font-size: 11px; font-weight: bold; margin-bottom: 12px; color: #252622; text-transform: uppercase; letter-spacing: 1px;">Items Ordered</div>
                         <div id="bill-items" style="font-size: 12px; line-height: 2;"></div>
                     </div>
-                    <div style="text-align: right; font-size: 18px; font-family: 'Playfair Display', serif; font-weight: bold; color: #702B3A; padding: 10px 0;">Total: Rs. <span id="bill-total">0</span></div>
+                    <div style="text-align: right; font-size: 18px; font-family: 'Playfair Display', serif; font-weight: bold; color: #252622; padding: 10px 0;">Total: Rs. <span id="bill-total">0</span></div>
                 </div>
             </div>
             <div class="p-4 border-t border-rose/30 bg-ivory space-y-2">
