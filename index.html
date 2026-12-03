@@ -3,7 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>STRAP &amp; WEAR | Discover Style. Experience Elegance.</title>
+    <title>STRAP &amp; WEAR — Thoughtful Style, Everyday Wear in Nepal</title>
+    <meta name="description" content="Discover thoughtfully selected fashion and lifestyle pieces at STRAP &amp; WEAR. Shop the latest collection in Nepal, with convenient ordering and delivery across Kathmandu Valley.">
+    <meta name="theme-color" content="#F7F6F2">
+    <meta property="og:title" content="STRAP &amp; WEAR — Thoughtful Style, Everyday Wear">
+    <meta property="og:description" content="A considered edit of everyday style, curated for Nepal.">
 
     <meta name="google-site-verification" content="GaczJQJ9aZ4mcUQNQeY0aATG7L6HngiZkwjnnq45OnI" />
 
@@ -224,6 +228,26 @@
             @keyframes preLineDraw { to { width: 140px; } }
         }
     
+
+        /* Editorial layout refinements */
+        .editorial-hero { position: relative; }
+        .editorial-hero h1 { max-width: 10ch; font-size: clamp(3.25rem, 6.8vw, 6.25rem); letter-spacing: -.055em; line-height: .98; font-weight: 600; }
+        .editorial-hero-copy { max-width: 29rem; font-size: 1rem; line-height: 1.9; }
+        .editorial-hero-image { position: relative; }
+        .editorial-hero-image::after { content: ''; position: absolute; inset: 14px -14px -14px 14px; border: 1px solid rgba(165,139,99,.55); pointer-events: none; z-index: 0; }
+        .editorial-hero-image img { position: relative; z-index: 1; }
+        .editorial-kicker { display: inline-flex; align-items: center; gap: .75rem; }
+        .editorial-kicker::before { content: ''; width: 28px; height: 1px; background: #A58B63; }
+        #productGrid > .group { padding-bottom: 1.1rem; }
+        #productGrid .group img { transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+        #productGrid .group:hover img { transform: scale(1.035); }
+        #productGrid .group h3 { letter-spacing: -.015em; }
+        @media (max-width: 767px) {
+            .editorial-hero h1 { max-width: 11ch; margin-left: auto; margin-right: auto; font-size: clamp(3.2rem, 14vw, 5rem); }
+            .editorial-hero-copy { margin-left: auto; margin-right: auto; font-size: .94rem; }
+            .editorial-hero-image::after { inset: 9px -9px -9px 9px; }
+        }
+
         /* STRAP & WEAR — refined editorial storefront */
         html { scroll-behavior: smooth; }
         body { background: #F7F6F2; color: #292A26; }
@@ -327,29 +351,29 @@
     <main class="flex-1 w-full">
 
         <!-- Hero Section -->
-        <section class="relative bg-ivory overflow-hidden">
+        <section class="editorial-hero relative bg-ivory overflow-hidden">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                    <div class="order-2 md:order-1 text-center md:text-left">
-                        <span class="text-champagne text-sm font-semibold tracking-widest uppercase mb-4 block">Exclusive Collection 2025</span>
+                    <div class="order-2 md:order-1 text-center md:text-left md:pr-8">
+                        <span class="text-champagne text-[11px] md:text-xs font-semibold tracking-[0.24em] uppercase mb-6 block">A considered edit · Curated in Nepal</span>
                         <h1 class="text-5xl md:text-7xl font-serif font-bold text-burgundy leading-[1.1] mb-6">
-                            Discover Style.<br>Experience Elegance.
+                            Wear your<br>point of view.
                         </h1>
                         <p class="text-charcoal/70 text-lg mb-10 max-w-md mx-auto md:mx-0">
-                            Explore thoughtfully selected collections that bring modern trends, quality, and style together.
+                            A thoughtful mix of everyday essentials and standout pieces. Find the details, fits and finishing touches that make a look your own.
                         </p>
                         <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
                             <a href="#shop" onclick="resetFilters()" class="bg-burgundy text-white font-semibold px-10 py-4 hover:bg-opacity-90 transition-all tracking-wide">
-                                Shop Now
+                                Explore the edit
                             </a>
                             <a href="#categories" class="bg-transparent border border-burgundy text-burgundy font-semibold px-10 py-4 hover:bg-burgundy hover:text-white transition-all tracking-wide">
-                                Explore Collections
+                                Coming soon
                             </a>
                         </div>
                     </div>
-                    <div class="order-1 md:order-2 relative">
-                        <div class="aspect-[4/5] md:aspect-square overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1000&auto=format&fit=crop" alt="Luxury Shopping" class="w-full h-full object-cover">
+                    <div class="editorial-hero-image order-1 md:order-2 relative mx-3 md:mx-0">
+                        <div class="aspect-[4/5] md:aspect-[5/6] overflow-hidden bg-[#E9E5DC]">
+                            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1000&auto=format&fit=crop" alt="A curated fashion collection from STRAP &amp; WEAR" class="w-full h-full object-cover" loading="eager" fetchpriority="high">
                         </div>
                     </div>
                 </div>
@@ -360,8 +384,8 @@
         <section class="py-20 bg-white" id="categories">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-16">
-                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-burgundy mb-4">Coming Soon Collection</h2>
-                    <p class="text-charcoal/60 text-sm mt-2">A sneak peek at the products we are bringing to Nepal next.</p>
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-burgundy mb-4">On the horizon</h2>
+                    <p class="text-charcoal/60 text-sm mt-2">A first look at what we are preparing next.</p>
                     <div class="w-16 h-[1px] bg-champagne mx-auto mt-6"></div>
                 </div>
                 <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6" id="upcomingGrid"></div>
@@ -373,8 +397,8 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex flex-col md:flex-row justify-between items-center mb-12 gap-6">
                     <div>
-                        <h2 class="text-3xl md:text-4xl font-serif font-bold text-burgundy" id="sectionTitle">New Arrivals</h2>
-                        <p class="text-charcoal/60 text-sm mt-2" id="sectionSubtitle">The latest additions to our collection.</p>
+                        <h2 class="text-3xl md:text-4xl font-serif font-bold text-burgundy" id="sectionTitle">The latest edit</h2>
+                        <p class="text-charcoal/60 text-sm mt-2" id="sectionSubtitle">Pieces worth making room for.</p>
                     </div>
                     <div class="flex items-center gap-4">
                         <button onclick="resetFilters()" id="clearFilterBtn" class="hidden text-xs text-burgundy border-b border-burgundy pb-1 font-semibold uppercase tracking-wider">Clear Filter</button>
@@ -403,15 +427,15 @@
                     <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1000&auto=format&fit=crop" alt="Brand Story" class="w-full h-full object-cover border-4 border-champagne">
                 </div>
                 <div>
-                    <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6">A World of Style,<br>Curated for You.</h2>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6">Good style is<br>in the details.</h2>
                     <div class="w-16 h-[1px] bg-champagne mb-8"></div>
                     <p class="text-white/80 text-lg leading-relaxed mb-6">
-                        Welcome to STRAP &amp; WEAR, your premier shopping destination in Nepal. We believe that style should be accessible, and shopping should be an experience.
+                        STRAP &amp; WEAR is an independent fashion destination based in Nepal. We believe getting dressed should feel effortless, personal and considered.
                     </p>
                     <p class="text-white/80 text-lg leading-relaxed mb-8">
-                        We carefully select products from trusted suppliers globally and bring them to Nepal so our customers can discover exceptional quality across fashion, lifestyle, and home categories all in one place. Our goal is to provide a convenient shopping experience, competitive prices, and reliable customer service.
+                        From everyday pieces to new-season finds, each collection is selected with versatility, detail and value in mind. Browse at your own pace, order with ease, and let us take care of the rest.
                     </p>
-                    <p class="font-serif italic text-champagne text-xl">"Thank you for choosing STRAP &amp; WEAR."</p>
+                    <p class="font-serif italic text-champagne text-xl">"Find your everyday signature."</p>
                 </div>
             </div>
         </section>
